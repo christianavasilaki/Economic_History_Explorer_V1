@@ -56,3 +56,6 @@ Strict comparisons use years with recorded values for all selected countries and
 Reusable data checks, analysis, charting, and table styling live in [`src/`](src/). The [`tests/`](tests/) directory covers these components.
 
 The data come from the IMF’s [Public Finances in Modern History database](https://www.imf.org/external/datamapper/datasets/FPP).
+
+Use and redistribution of the data are subject to the
+[IMF's terms for statistical data](https://www.imf.org/en/About/copyright-and-terms).
